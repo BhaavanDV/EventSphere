@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <h1>Task 2 form</h1>
+    <p>Welcome to Task 2</p>
+
+    <% if (message) { %>
+        <p style="color: green;"><%= message %></p>
+    <% } %>
+
+    <form action="/submit" method="POST" onsubmit="return validateForm()">
+
+        <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Enter your name"
+            required
+            minlength="3"
+            maxlength="50"
+            pattern="^[A-Za-z ]+$"
+        >
+        <br><br>
+
+        <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+        <br><br>
+
+        <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Password"
+            required
+            minlength="8"
+        >
+        <br><br>
+
+        <input
+            type="number"
+            name="age"
+            id="age"
+            placeholder="Age"
+            required
+            min="1"
+            max="120"
+        >
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script>
+    function validateForm() {
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const password = document.getElementById("password").value;
+        const age = parseInt(document.getElementById("age").value);
+
+        const namePattern = /^[A-Za-z ]+$/;
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!namePattern.test(name)) {
+            alert("Invalid name");
+            return false;
+        }
+
+        if (!emailPattern.test(email)) {
+            alert("Invalid email");
+            return false;
+        }
+
+        if (password.length < 8) {
+            alert("Weak password");
+            return false;
+        }
+
+        if (isNaN(age) || age < 1 || age > 120) {
+            alert("Invalid age");
+            return false;
+        }
+
+        return true;
+    }
+    </script>
+
+</body>
+</html>

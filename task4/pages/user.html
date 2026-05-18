@@ -1,0 +1,27 @@
+<div class="container mt-5" style="max-width: 600px;">
+    <div class="text-center mb-5"> User profile</div>
+
+    <div id="user-loading" class="text-center">
+        <p>loading user</p>
+    </div>
+
+    <div id="user-data" class="d-none">
+        <div class="card p-4 shadow-sm">
+            <h4 id="user-name"></h4>
+
+            <p class="text-muted mb-1" id="user-email"></p>
+
+            <small class="text-secondary" id="user-id"></small>
+        </div>
+
+        <div class="mt-4 d-flex gap-2">
+            <button id="deleteBtn" class="btn btn-danger">Delete</button>
+
+            <a href="/" data-link class="btn btn-outline-secondary">Back</a>
+        </div>
+    </div>
+
+    <div id="user-error" class="text-center text-danger d-none">
+        <p>failed to load user </p>
+    </div>
+</div>

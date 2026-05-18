@@ -1,0 +1,21 @@
+{
+  "name": "eventsphere",
+  "version": "1.0.0",
+  "description": "EventSphere SPA Project",
+  "main": "server/server.js",
+
+  "type": "module",
+
+  "scripts": {
+    "start": "node ./server/server.js",
+    "dev": "node --watch ./server/server.js"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "eventsphere",
+  "version": "1.0.0",
+  "description": "EventSphere SPA Project",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ./server/server.js",
+    "dev": "node --watch ./server/server.js"
+  },
+  "keywords": [
+    "spa",
+    "express",
+    "javascript",
+    "frontend",
+    "backend"
+  ],
+  "author": "Bhaavan",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,111 @@
+body{
+    font-family: 'Segoe UI', 'sans-serif';
+    margin:0;
+    padding:0;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(150deg, #000, #434343);
+    color:violet;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(255,255,255,0.1);
+    left:-50px;
+    border-radius:50%;
+    animation: float 6s infinite alternate;
+  
+}
+
+@keyframes float{
+    from { transform : translateY(0px); }
+    to { transform: translateY(40px); }
+    }
+
+
+.delay{
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform: translateY(30px);
+    }
+    
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.glow-btn{
+    transition: all 0.3s ease;
+}
+
+
+
+
+.glow-btn:hover{
+    box-shadow: 0 0 30px pink;
+    transform: scale(1.05);
+}
+
+
+.feature-card{
+    background:red;
+    border-radius:50px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+
+.feature-card:hover{
+     transform: translateY(-12px) scale(1.03);
+     box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+}
+
+
+.icon{
+    font-size: 50px;
+    color: #0d6efd;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+
+.feature-card:hover .icon{
+    transform: rotate(10deg) scale(1.2);
+}
+
+
+.stats-section{
+    background: #f8f9fa;
+    padding : 60px 0;
+}
+
+.counter{
+    font-size: 40px;
+    font-weight:bold;
+    
+    transition: all 0.3s ease;
+}
+
+.counter:hover{
+    color: #0d6efd;
+    transform: scale(1.2);
+}
+
+.footer{
+    background: #222;
+    color: red;
+}
+
